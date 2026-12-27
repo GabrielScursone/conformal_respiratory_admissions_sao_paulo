@@ -1,0 +1,38 @@
+{
+ "0.8": {
+  "median": 0.05205479452054795,
+  "p95": 0.09090909090909094,
+  "p_Static split": 5e-05,
+  "p_Rolling window": 0.0527,
+  "p_ACI": 0.0832,
+  "p_DtACI": 0.2374,
+  "p_Quantile tracking": 0.75275,
+  "p_Mondrian": 0.2107,
+  "p_ES-ACI": 0.2091,
+  "p_Scaled window": 0.71215
+ },
+ "0.9": {
+  "median": 0.03913043478260869,
+  "p95": 0.06590909090909092,
+  "p_Static split": 0.00015,
+  "p_Rolling window": 0.18425,
+  "p_ACI": 0.34025,
+  "p_DtACI": 0.47305,
+  "p_Quantile tracking": 0.34025,
+  "p_Mondrian": 0.29605,
+  "p_ES-ACI": 0.5247,
+  "p_Scaled window": 0.47305
+ },
+ "0.95": {
+  "median": 0.027272727272727337,
+  "p95": 0.050000000000000044,
+  "p_Static split": 0.0001,
+  "p_Rolling window": 0.0634,
+  "p_ACI": 0.21905,
+  "p_DtACI": 0.3537,
+  "p_Quantile tracking": 0.10485,
+  "p_Mondrian": 0.0852,
+  "p_ES-ACI": 0.3537,
+  "p_Scaled window": 0.62715
+ }
+}

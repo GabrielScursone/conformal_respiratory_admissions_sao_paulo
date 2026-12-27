@@ -1,0 +1,5 @@
+# Panel only. The analysis has its own requirements.txt at the root of the repository.
+streamlit>=1.69,<2
+pandas>=2.2
+numpy>=1.26
+plotly>=6
